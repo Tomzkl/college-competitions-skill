@@ -1,0 +1,45 @@
+---
+name: 💬 参赛经验分享
+description: 分享你实际参加某个竞赛的经验、心得、避坑
+title: "[经验] 竞赛名称 XX奖 - 一句话总结"
+labels: ["experience", "community"]
+body:
+  - type: markdown
+    attributes:
+      value: "你的真实参赛经验，比任何教科书都有价值。感谢分享！"
+  - type: input
+    id: competition
+    attributes:
+      label: 竞赛名称和奖项
+      placeholder: "如：数模国赛 省一 / 蓝桥杯 C++ B组 国二"
+    validations:
+      required: true
+  - type: input
+    id: background
+    attributes:
+      label: 你的背景（可选，但能让读者更好地评估参考价值）
+      placeholder: "如：XX大学 XX专业 大三"
+  - type: textarea
+    id: experience
+    attributes:
+      label: 你的经验
+      description: |
+        可以包括：
+        - 备赛时间线和节奏
+        - 最有用的学习资源
+        - 比赛中遇到的最大困难及怎么解决的
+        - 如果重来一次会做哪些不同的决定
+        - 给后来者的建议
+    validations:
+      required: true
+  - type: textarea
+    id: pitfalls
+    attributes:
+      label: 有哪些坑（别人最容易踩的）
+      description: 你看到别人（或自己）犯过的错误
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: 同意
+      options:
+        - label: 我同意这个经验被整合到项目文档中（会保留匿名，除非你选择留名）

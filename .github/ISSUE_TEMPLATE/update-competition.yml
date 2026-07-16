@@ -1,0 +1,61 @@
+---
+name: 📅 竞赛信息更新
+description: 某竞赛的时间节点、规则、赛道、评分标准等发生了变化
+title: "[更新] 竞赛名称 - 简要描述变更"
+labels: ["update", "competition-info"]
+body:
+  - type: markdown
+    attributes:
+      value: "感谢你帮助保持竞赛信息的时效性！请填写以下信息："
+  - type: input
+    id: competition
+    attributes:
+      label: 竞赛名称
+      description: 哪个竞赛的信息需要更新？
+      placeholder: 如：蓝桥杯、数模国赛、互联网+
+    validations:
+      required: true
+  - type: dropdown
+    id: change_type
+    attributes:
+      label: 变更类型
+      options:
+        - 时间节点（报名/比赛/提交日期变更）
+        - 赛道或组别调整
+        - 评分标准变化
+        - 参赛资格变更
+        - 报名费变化
+        - 官网/报名入口变更
+        - 竞赛停办或更名
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: old_info
+    attributes:
+      label: 旧信息（项目里当前写的是什么）
+      description: 引用项目中当前的描述
+      placeholder: "如：蓝桥杯省赛时间为每年4月"
+    validations:
+      required: true
+  - type: textarea
+    id: new_info
+    attributes:
+      label: 新信息（正确信息是什么）
+      description: 尽可能具体
+      placeholder: "如：2027年蓝桥杯省赛时间为4月12日"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 信息来源（官方通知链接）
+      description: 竞赛官网通知、学校教务处文件等——方便核实
+      placeholder: "https://dasai.lanqiao.cn/notice/..."
+    validations:
+      required: true
+  - type: textarea
+    id: affected_files
+    attributes:
+      label: 影响了哪些文件（如果你知道的话）
+      description: 可选。比如 competition-catalog.md 第几行

@@ -1,0 +1,26 @@
+---
+name: 🐛 内容错误
+description: 发现事实错误、错别字、死链接、逻辑矛盾
+title: "[错误] 简要描述问题"
+labels: ["bug"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: 问题位置
+      description: 哪个文件、哪一行或哪个章节？
+      placeholder: "如：competition-catalog.md 蓝桥杯章节"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题描述
+      description: 当前写了什么？正确应该是什么？
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 佐证来源（如有）
+      description: 官方通知、数据来源等

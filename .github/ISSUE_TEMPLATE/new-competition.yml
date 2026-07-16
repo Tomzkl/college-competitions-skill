@@ -1,0 +1,46 @@
+---
+name: ➕ 新增竞赛
+description: 提议收录一个尚未被覆盖的重要竞赛
+title: "[新增] 竞赛名称"
+labels: ["new-competition"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 竞赛全称
+    validations:
+      required: true
+  - type: input
+    id: organizer
+    attributes:
+      label: 主办方
+      placeholder: "如：教育部、共青团中央、中国数学会..."
+  - type: input
+    id: url
+    attributes:
+      label: 官网链接
+  - type: dropdown
+    id: category
+    attributes:
+      label: 大类
+      options:
+        - 创新创业类
+        - 算法编程类
+        - 数学建模类
+        - 电子硬件类
+        - 机械土木类
+        - 文社科类
+        - 交叉学科类
+        - 不确定
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么这个竞赛值得收录
+      description: 参赛规模、含金量、认可度、独特性
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 你知道的信息
+      description: 赛制、时间、评分标准、备赛建议——知道多少写多少
